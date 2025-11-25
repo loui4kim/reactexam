@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/loui4kim/reactexam/static/css/main.32e61399.css",
+    "main.js": "/loui4kim/reactexam/static/js/main.98b532fb.js",
+    "index.html": "/loui4kim/reactexam/index.html",
+    "main.32e61399.css.map": "/loui4kim/reactexam/static/css/main.32e61399.css.map",
+    "main.98b532fb.js.map": "/loui4kim/reactexam/static/js/main.98b532fb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32e61399.css",
+    "static/js/main.98b532fb.js"
+  ]
+}
